@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Mini Terminal
+Comment=Open a terminal using the shared foot process
+Icon=foot
+Type=Application
+Categories=System;TerminalEmulator;
+Terminal=false
+Exec=mini-foot

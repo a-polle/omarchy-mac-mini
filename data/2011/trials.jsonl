@@ -1,0 +1,9 @@
+{"test":"1920x1080-60.mp4/no","seconds":0.9914116130021284,"cpu":2.7082759999999997,"exit":0,"temp":68.0,"vaapi":false,"ended":true}
+{"test":"1920x1080-60.mp4/vaapi-copy","seconds":1.2407390529988334,"cpu":0.38891100000000023,"exit":-11,"temp":72.0,"vaapi":false,"ended":false}
+{"test":"1920x1080-60.mp4/vaapi-copy","seconds":1.5178252299956512,"cpu":3.0141470000000004,"exit":0,"temp":79.0,"vaapi":false,"ended":true}
+{"test":"1920x1080-60.mp4/no","seconds":0.9814995560009265,"cpu":2.7232890000000003,"exit":0,"temp":80.0,"vaapi":false,"ended":true}
+{"test":"1920x1080-60.mp4/no","seconds":0.9462119669988169,"cpu":2.695950999999999,"exit":0,"temp":81.0,"vaapi":false,"ended":true}
+{"test":"1920x1080-60.mp4/vaapi-copy","seconds":1.5473408269972424,"cpu":0.4412640000000003,"exit":-11,"temp":74.0,"vaapi":false,"ended":false}
+{"test":"1920x1080-60.mp4/vaapi-copy","seconds":1.5873831810022239,"cpu":0.4328409999999998,"exit":-11,"temp":66.0,"vaapi":false,"ended":false}
+{"test":"1920x1080-60.mp4/no","seconds":0.9326339109975379,"cpu":2.6985770000000002,"exit":0,"temp":66.0,"vaapi":false,"ended":true}
+{"test":"1920x1080-60.mp4/no","seconds":0.9130017269999371,"cpu":2.7232070000000004,"exit":0,"temp":77.0,"vaapi":false,"ended":true}

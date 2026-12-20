@@ -1,0 +1,4 @@
+{"test": "connect-cpu-1280x720", "seconds": 2.65}
+{"test": "connect-cpu-1920x1080", "seconds": 1.566}
+{"test": "connect-gpu-1280x720", "seconds": 1.75}
+{"test": "connect-gpu-1920x1080", "seconds": 1.897}

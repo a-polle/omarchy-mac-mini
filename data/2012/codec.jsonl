@@ -1,0 +1,12 @@
+{"test":"gliff-cpu-720","seconds":1.156782755999302,"status":0}
+{"test":"gliff-cpu-720","seconds":1.1216055119948578,"status":0}
+{"test":"gliff-cpu-720","seconds":1.1149629810024635,"status":0}
+{"test":"gliff-gpu-720","seconds":0.9489085009990958,"status":0}
+{"test":"gliff-gpu-720","seconds":0.9550263519995497,"status":0}
+{"test":"gliff-gpu-720","seconds":0.9051011039991863,"status":0}
+{"test":"gliff-cpu-1080","seconds":2.29160632899584,"status":0}
+{"test":"gliff-cpu-1080","seconds":2.2818135650013573,"status":0}
+{"test":"gliff-cpu-1080","seconds":2.2838960200024303,"status":0}
+{"test":"gliff-gpu-1080","seconds":1.8584808770028758,"status":0}
+{"test":"gliff-gpu-1080","seconds":1.9202520460021333,"status":0}
+{"test":"gliff-gpu-1080","seconds":1.8652795419984614,"status":0}

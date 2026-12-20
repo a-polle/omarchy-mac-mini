@@ -1,0 +1,14 @@
+{"test":"Python","pss":17260,"seconds":0.18751597899972694}
+{"test":"Rust","pss":1794,"seconds":0.00539912599924719}
+{"test":"Rust","pss":1766,"seconds":0.004815896005311515}
+{"test":"Python","pss":17293,"seconds":0.19166772299649892}
+{"test":"Python","pss":17330,"seconds":0.18683164799585938}
+{"test":"Rust","pss":1826,"seconds":0.004403372993692756}
+{"test":"Rust","pss":1766,"seconds":0.004396042000735179}
+{"test":"Python","pss":17290,"seconds":0.18912734900368378}
+{"test":"Python","pss":17192,"seconds":0.1871890349939349}
+{"test":"Rust","pss":1798,"seconds":0.0051879560051020235}
+{"test":"Rust","pss":1782,"seconds":0.00407980200543534}
+{"test":"Python","pss":17320,"seconds":0.1900534809974488}
+{"test":"Python","pss":17298,"seconds":0.18829761000233702}
+{"test":"Rust","pss":1774,"seconds":0.004593976998876315}

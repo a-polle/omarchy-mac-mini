@@ -1,0 +1,14 @@
+{"test":"default","seconds":8.598472110999865,"cpu":16.610577,"exit":0,"samples":478,"maxdrop":30,"vaapi":false}
+{"test":"two-threads","seconds":8.336658184001863,"cpu":16.533141999999998,"exit":0,"samples":478,"maxdrop":31,"vaapi":false}
+{"test":"two-threads","seconds":8.56437681800162,"cpu":16.386061000000005,"exit":0,"samples":478,"maxdrop":30,"vaapi":false}
+{"test":"default","seconds":8.576724366001145,"cpu":16.550485999999992,"exit":0,"samples":478,"maxdrop":31,"vaapi":false}
+{"test":"default","seconds":8.359417399995436,"cpu":16.602610000000013,"exit":0,"samples":478,"maxdrop":30,"vaapi":false}
+{"test":"two-threads","seconds":8.349320132001594,"cpu":16.35583799999999,"exit":0,"samples":478,"maxdrop":32,"vaapi":false}
+{"test":"two-threads","seconds":8.570409291001852,"cpu":16.335228999999998,"exit":0,"samples":478,"maxdrop":31,"vaapi":false}
+{"test":"default","seconds":8.54053746900172,"cpu":16.635651000000024,"exit":0,"samples":478,"maxdrop":30,"vaapi":false}
+{"test":"default","seconds":8.59062239400373,"cpu":16.43259599999999,"exit":0,"samples":478,"maxdrop":30,"vaapi":false}
+{"test":"two-threads","seconds":8.529076320002787,"cpu":16.417718999999977,"exit":0,"samples":478,"maxdrop":30,"vaapi":false}
+{"test":"two-threads","seconds":8.311326423005085,"cpu":16.493723000000017,"exit":0,"samples":478,"maxdrop":33,"vaapi":false}
+{"test":"default","seconds":8.571145489993796,"cpu":16.448699000000005,"exit":0,"samples":478,"maxdrop":30,"vaapi":false}
+{"test":"default","seconds":8.32488866100175,"cpu":16.43892299999999,"exit":0,"samples":479,"maxdrop":31,"vaapi":false}
+{"test":"two-threads","seconds":8.30349572400155,"cpu":16.329462000000007,"exit":0,"samples":478,"maxdrop":30,"vaapi":false}

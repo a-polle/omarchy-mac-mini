@@ -1,0 +1,17 @@
+#!/bin/bash
+# One shared process per Wayland display. Leave standalone foot available.
+set -eu
+display=${WAYLAND_DISPLAY:-}
+if [[ $display =~ ^wayland-[0-9]+$ && -S ${XDG_RUNTIME_DIR:-}/$display ]]; then
+    socket="$XDG_RUNTIME_DIR/mini-foot-$display.sock"
+    if [[ ! -S $socket ]]; then
+        systemd-run --user --quiet --collect --unit="mini-foot-$display" \
+          --property=PartOf=graphical-session.target --setenv="WAYLAND_DISPLAY=$display" \
+          /usr/bin/foot --server="$socket" || :
+        for i in {1..50}; do [[ -S $socket ]] && break; sleep .02; done
+    fi
+    if [[ -S $socket ]]; then
+        exec /usr/bin/footclient --server-socket="$socket" "$@"
+    fi
+fi
+exec /usr/bin/foot "$@"
