@@ -1,10 +1,12 @@
 # Three Intel Mac minis on Omarchy
 
-**20 December 2026 · Omarchy 4.6.1 · Individual field tests**
+**20–21 December 2026 · Omarchy 4.6.1 · Individual field tests**
 
 If I had all three machines on the same desk, I would start with the 2012 for a light desktop and the 2018 for programming alongside background services. The 2011 is still interesting if you already have one. Check graphics initialization and cooling before relying on it for video.
 
 [2011 review](mac-mini-2011.md) · [2012 review](mac-mini-2012.md) · [2018 review](mac-mini-2018.md) · [Method](../docs/method.md)
+
+[21 December follow-up on desktop performance and remote Screen sessions](desktop-and-screen.md)
 
 ## What changed
 

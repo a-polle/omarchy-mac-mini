@@ -82,3 +82,7 @@ The unrestricted mixed baseline finished, but a startup temperature spike stoppe
 I scrolled a local Firefox page for five minutes beside a 1080p30 video, launching a terminal every ten seconds. With the server already running and H.264 offload enabled, median command startup went from 21.82 to 4.29 ms. Median child CPU time fell from 117.04 to 103.26 seconds. Browser p99 improved from 18 to 17 ms and the median number of gaps above 33.33 ms fell from 59 to 46. Median peak temperature rose from 79 to 81 °C. The package throttle counter still read zero at the end.
 
 The two changes ran together. I cannot assign the improvement to either alone. [All six limited runs](2018-mixed.md) and the [earlier unrestricted baseline](../data/2018/mixed.jsonl) are available separately.
+
+## Follow-up on 21 December 2026
+
+I kept hardware encoding at 1080p. The packaged server delivered 18.8–29.0 frames per second across three remote trials. A simultaneous CPU benchmark triggered the temperature guard during a separate pair. [Desktop and Screen measurements](desktop-and-screen.md)

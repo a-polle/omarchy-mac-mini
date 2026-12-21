@@ -88,3 +88,7 @@ Over the existing SSH route I measured a median 49 ms echo, 6.75 MiB/s to the Mi
 I repeated a five-minute scroll six times, opening a terminal every ten seconds. The longer video test had already reached the temperature guard, so I left video out on this Mini. Each run opened 30 terminals. The first launch of the server was outside the timed section.
 
 Across the three pairs, the median of run-level command medians went from 46.98 ms to 11.41 ms. The corresponding p95 went from 66.66 ms to 16.15 ms. Firefox p99 stayed at 18 ms. The median count of gaps longer than 33.33 ms rose from 33 to 38. Peak readings were close to the temperature guard. I would use the shortcut for frequent commands and keep an eye on cooling. [All six runs](2011-mixed.md)
+
+## Follow-up on 21 December 2026
+
+The 15-minute scrolling test peaked at 84°C without video, just below the 85°C stop. Software encoding at 720p delivered about 28 frames per second, with occasional long gaps. [Desktop and Screen measurements](desktop-and-screen.md)

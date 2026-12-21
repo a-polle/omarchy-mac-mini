@@ -73,3 +73,7 @@ The existing SSH route gave a median 47 ms echo, 7.97 MiB/s to the Mini and 2.68
 I tiled a 1080p30 video beside a scrolling local Firefox page, then opened a terminal every ten seconds. In three five-minute pairs, the median command start fell from 40.56 ms to 9.76 ms with a prestarted terminal server and H.264 hardware decoding. Median child CPU time went from 340.82 to 299.57 seconds, a 12.1% reduction.
 
 The browser p99 stayed at 19 ms. The median count of intervals longer than 33.33 ms went from 89 to 96. I found a faster path into a shell and lower CPU use while video was playing. I would not describe scrolling as faster. [All six runs](2012-mixed.md)
+
+## Follow-up on 21 December 2026
+
+I kept hardware decoding for local H.264 playback and chose software encoding at 720p for remote control. In two trials routed through the 2018 Mini, the longest gaps were 212 and 178 ms. [Desktop and Screen measurements](desktop-and-screen.md)

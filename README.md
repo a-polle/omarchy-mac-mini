@@ -1,6 +1,6 @@
 # Omarchy on three Intel Mac minis
 
-**2011, 2012 and 2018 · Omarchy 4.6.1 · Community field tests, 20 December 2026**
+**2011, 2012 and 2018 · Omarchy 4.6.1 · Community field tests, 20–21 December 2026**
 
 These three headless Macs run the same desktop with very different graphics hardware. The 2011 Radeon draws the desktop but crashed during hardware video decoding. The 2012 Intel chip saved CPU time playing H.264. The 2018 Mini ran a desktop alongside storage and container services.
 
@@ -15,6 +15,8 @@ I kept the visual effects and tested two small changes anyone with matching hard
 [Compare the three machines](reports/comparison.md) · [Methods and limitations](docs/method.md) · [Recovery](docs/recovery.md)
 
 ![Terminal window visibility measured on all three computers](assets/terminals.svg)
+
+[21 December follow-up on desktop performance and remote Screen sessions](reports/desktop-and-screen.md)
 
 ## Check your machine first
 
